@@ -3263,9 +3263,3 @@ The insert was refused and the table count stayed at 10.
 5. Use two devices, one as the customer and one as the admin. For the Security cases you also need an API tool such as Postman, and a second Supabase user that is not the admin (delete it after the test).
 6. Go module by module, high priority first.
 7. Write what you see under Actual result and set the Status. Give any new bug an ID in the bug table.
-
-Files:
-
-- `test_case.md` is this page
-- `QR_Menu_App_Test_Cases_Final.xlsx` has the same cases as a sheet, with a summary that updates itself
-- `LICENSE` is the MIT licence
